@@ -1,0 +1,14 @@
+services:
+  qiita-contents-dev:
+    build: .
+    image: node:20
+    container_name: qiita-contents-dev
+    working_dir: /workspace
+    volumes:
+      - ./:/workspace
+      - ~/.config/qiita-cli:/root/.config/qiita-cli
+    tty: true
+    ports:
+      - "8888:8888"
+    stdin_open: true
+    command: bash
