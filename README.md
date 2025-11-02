@@ -26,3 +26,34 @@ qiita-contents/
 ## 使い方
 
 https://qiita.com/Qiita/items/32c79014509987541130
+
+---
+
+## Docker を使った開発環境
+
+このリポジトリでは、Docker コンテナ上で Qiita CLI コマンドを利用できます。
+
+### 1. コンテナ起動
+
+```sh
+docker compose up
+```
+
+### 2. コンテナに入る
+
+```sh
+docker compose exec -it qiita-contents-dev bash
+```
+
+### 3. Qiita CLI コマンドの実行例
+
+※ Qiita CLI の詳細は[公式ドキュメント](https://github.com/increments/qiita-cli)も参照してください。
+
+```sh
+npx qiita preview
+npx qiita new {記事名}
+npx qiita help
+# etc
+```
+
+---
